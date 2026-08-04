@@ -1,19 +1,38 @@
 {
   "hashtags": [
-    "Biểu tình diễn ra tại Mỹ",
+    "Điều tra nợ tại Mỹ",
     "Nhân sự,Đại hội Đảng các cấp",
     "Dịch Covid19"
   ],
   "topMenu": [
-    { "text": "Trang chủ", "icon": "assets/icons/home_icon.svg" },
-    { "text": "Sự kiện" },
-    { "text": "doanh nghiệp" },
-    { "text": "tiếp thị" },
-    { "text": "kinh tế" },
-    { "text": "xã hội" },
-    { "text": "Pháp luật" },
-    { "text": "quốc tế" },
-    { "text": "video" }
+    {
+      "text": "Trang chủ",
+      "icon": "assets/icons/home_icon.svg"
+    },
+    {
+      "text": "Sự kiện"
+    },
+    {
+      "text": "doanh nghiệp"
+    },
+    {
+      "text": "tiếp thị"
+    },
+    {
+      "text": "kinh tế"
+    },
+    {
+      "text": "xã hội"
+    },
+    {
+      "text": "Pháp luật"
+    },
+    {
+      "text": "quốc tế"
+    },
+    {
+      "text": "video"
+    }
   ],
   "megaMenu": [
     {
@@ -117,7 +136,8 @@
     },
     {
       "category": "pháp luật",
-      "title": "Hà Nội thúc đẩy quan hệ thương mại đầu tư với Nhật Bản trong điều kiện \"bình thường mới\""
+      "title": "Hà Nội thúc đẩy quan hệ thương mại đầu tư với Nhật Bản trong điều kiện \"bình thường mới\"",
+      "hasIcon": true
     },
     {
       "category": "Doanh nghiệp",
@@ -157,187 +177,204 @@
       "title": "Giảm 50% phí trước bạ ô tô: Xe sang có giá lăn bánh giảm \"khủng\"",
       "category": "xã hội",
       "image": "assets/images/articles_im2.png",
-      "excerpt": "Đêm ngày 6/3, Ban chỉ đạo phòng chống dịch Covid-19 Hà Nội triệu tập cuộc họp khẩn cấp trong đêm để thông tin về sự việc liên quan đến dịch Covid-19. Cuộc họp đã công bố xác nhận thêm"
+      "excerpt": "Đêm ngày 6/3, Ban chỉ đạo phòng chống dịch Covid-19 Hà Nội triệu tập cuộc họp khẩn cấp trong đêm để thông tin về sự việc liên quan đến dịch Covid-19. Cuộc họp đã công bố xác nhận thêm",
+      "hasIcon": true
     },
     {
       "id": 3,
       "title": "Doanh nghiệp bất động sản ảnh hưởng ra sao bởi dịch Covid 19?",
-      "category": "Doanh nghiệp",
+      "category": "doanh nghiệp",
       "image": "assets/images/articles_im3.png",
       "excerpt": "Đêm ngày 6/3, Ban chỉ đạo phòng chống dịch Covid-19 Hà Nội triệu tập cuộc họp khẩn cấp trong đêm để thông tin về sự việc liên quan đến dịch Covid-19. Cuộc họp đã công bố xác nhận thêm"
     },
     {
       "id": 4,
-      "title": "Có 1 tỷ đồng nên đầu tư vào phân khúc BĐS nào để sinh lời nhanh chóng?",
-      "category": "kinh tế",
+      "title": "Bắc Kạn: Doanh nghiệp đề xuất nhiều giải pháp vượt khó hậu COVID-19",
+      "category": "tiếp thị",
       "image": "assets/images/articles_im1.png",
-      "excerpt": "Đêm ngày 6/3, Ban chỉ đạo phòng chống dịch Covid-19 Hà Nội triệu tập cuộc họp khẩn cấp trong đêm để thông tin về sự việc liên quan đến dịch Covid-19. Cuộc họp đã công bố xác nhận thêm"    },
-    {
-      "id": 5,
-      "title": "Giảm 50% phí trước bạ ô tô: Xe sang có giá lăn bánh giảm \"khủng\"",
-      "category": "xã hội",
-      "image": "assets/images/articles_im2.png",
       "excerpt": "Đêm ngày 6/3, Ban chỉ đạo phòng chống dịch Covid-19 Hà Nội triệu tập cuộc họp khẩn cấp trong đêm để thông tin về sự việc liên quan đến dịch Covid-19. Cuộc họp đã công bố xác nhận thêm"
     },
     {
-      "id": 6,
-      "title": "Doanh nghiệp bất động sản ảnh hưởng ra sao bởi dịch Covid 19?",
-      "category": "Kinh tế",
-      "image": "assets/images/articles_im3.png",
-      "excerpt": "Đêm ngày 6/3, Ban chỉ đạo phòng chống dịch Covid-19 Hà Nội triệu tập cuộc họp khẩn cấp trong đêm để thông tin về sự việc liên quan đến dịch Covid-19. Cuộc họp đã công bố xác nhận thêm6."
-    },
-    {
       "id": 5,
-      "title": "Có 1 tỷ đồng nên đầu tư vào phân khúc BĐS nào để sinh lời nhanh chóng?",
+      "title": "Quy hoạch băng tần cho hệ thống di động IMT... chưa phù hợp",
       "category": "kinh tế",
-      "image": "assets/images/articles_im1.png",
-      "excerpt": "Đêm ngày 6/3, Ban chỉ đạo phòng chống dịch Covid-19 Hà Nội triệu tập cuộc họp khẩn cấp trong đêm để thông tin về sự việc liên quan đến dịch Covid-19. Cuộc họp đã công bố xác nhận thêm"    },
-    {
-      "id": 6,
-      "title": "Giảm 50% phí trước bạ ô tô: Xe sang có giá lăn bánh giảm \"khủng\"",
-      "category": "xã hội",
       "image": "assets/images/articles_im2.png",
       "excerpt": "Đêm ngày 6/3, Ban chỉ đạo phòng chống dịch Covid-19 Hà Nội triệu tập cuộc họp khẩn cấp trong đêm để thông tin về sự việc liên quan đến dịch Covid-19. Cuộc họp đã công bố xác nhận thêm"
     },
     {
-      "id": 5,
-      "title": "Doanh nghiệp bất động sản ảnh hưởng ra sao bởi dịch Covid 19?",
-      "category": "Xã hội",
-      "image": "assets/images/articles_im3.png",
-      "excerpt": "Đêm ngày 6/3, Ban chỉ đạo phòng chống dịch Covid-19 Hà Nội triệu tập cuộc họp khẩn cấp trong đêm để thông tin về sự việc liên quan đến dịch Covid-19. Cuộc họp đã công bố xác nhận thêm5."
-    },
-    {
       "id": 6,
-      "title": "Giảm 50% phí trước bạ ô tô: Xe sang có giá lăn bánh giảm \"khủng\"",
-      "category": "xã hội",
-      "image": "assets/images/articles_im2.png",
+      "title": "Quảng Nam xây dựng chiến lược phát triển cho cây sâm Ngọc Linh và các dược liệu",
+      "category": "quốc tế",
+      "image": "assets/images/articles_im3.png",
       "excerpt": "Đêm ngày 6/3, Ban chỉ đạo phòng chống dịch Covid-19 Hà Nội triệu tập cuộc họp khẩn cấp trong đêm để thông tin về sự việc liên quan đến dịch Covid-19. Cuộc họp đã công bố xác nhận thêm"
-    },
-    {
-      "id": 5,
-      "title": "Doanh nghiệp bất động sản ảnh hưởng ra sao bởi dịch Covid 19?",
-      "category": "Xã hội",
-      "image": "assets/images/articles_im3.png",
-      "excerpt": "Đêm ngày 6/3, Ban chỉ đạo phòng chống dịch Covid-19 Hà Nội triệu tập cuộc họp khẩn cấp trong đêm để thông tin về sự việc liên quan đến dịch Covid-19. Cuộc họp đã công bố xác nhận thêm5."
-    },
-    {
-      "id": 6,
-      "title": "Doanh nghiệp bất động sản ảnh hưởng ra sao bởi dịch Covid 19?",
-      "category": "Kinh tế",
-      "image": "assets/images/articles_im3.png",
-      "excerpt": "Đêm ngày 6/3, Ban chỉ đạo phòng chống dịch Covid-19 Hà Nội triệu tập cuộc họp khẩn cấp trong đêm để thông tin về sự việc liên quan đến dịch Covid-19. Cuộc họp đã công bố xác nhận thêm6."
-    },
-    {
-      "id": 5,
-      "title": "Doanh nghiệp bất động sản ảnh hưởng ra sao bởi dịch Covid 19?",
-      "category": "Xã hội",
-      "image": "assets/images/articles_im3.png",
-      "excerpt": "Đêm ngày 6/3, Ban chỉ đạo phòng chống dịch Covid-19 Hà Nội triệu tập cuộc họp khẩn cấp trong đêm để thông tin về sự việc liên quan đến dịch Covid-19. Cuộc họp đã công bố xác nhận thêm5."
-    },
-    {
-      "id": 6,
-      "title": "Doanh nghiệp bất động sản ảnh hưởng ra sao bởi dịch Covid 19?",
-      "category": "Kinh tế",
-      "image": "assets/images/articles_im3.png",
-      "excerpt": "Đêm ngày 6/3, Ban chỉ đạo phòng chống dịch Covid-19 Hà Nội triệu tập cuộc họp khẩn cấp trong đêm để thông tin về sự việc liên quan đến dịch Covid-19. Cuộc họp đã công bố xác nhận thêm6."
-    },
-    {
-      "id": 5,
-      "title": "Doanh nghiệp bất động sản ảnh hưởng ra sao bởi dịch Covid 19?",
-      "category": "Xã hội",
-      "image": "assets/images/articles_im3.png",
-      "excerpt": "Đêm ngày 6/3, Ban chỉ đạo phòng chống dịch Covid-19 Hà Nội triệu tập cuộc họp khẩn cấp trong đêm để thông tin về sự việc liên quan đến dịch Covid-19. Cuộc họp đã công bố xác nhận thêm5."
-    },
-    {
-      "id": 6,
-      "title": "Doanh nghiệp bất động sản ảnh hưởng ra sao bởi dịch Covid 19?",
-      "category": "Kinh tế",
-      "image": "assets/images/articles_im3.png",
-      "excerpt": "Đêm ngày 6/3, Ban chỉ đạo phòng chống dịch Covid-19 Hà Nội triệu tập cuộc họp khẩn cấp trong đêm để thông tin về sự việc liên quan đến dịch Covid-19. Cuộc họp đã công bố xác nhận thêm6."
-    },
-    {
-      "id": 5,
-      "title": "Doanh nghiệp bất động sản ảnh hưởng ra sao bởi dịch Covid 19?",
-      "category": "Xã hội",
-      "image": "assets/images/articles_im3.png",
-      "excerpt": "Đêm ngày 6/3, Ban chỉ đạo phòng chống dịch Covid-19 Hà Nội triệu tập cuộc họp khẩn cấp trong đêm để thông tin về sự việc liên quan đến dịch Covid-19. Cuộc họp đã công bố xác nhận thêm5."
-    },
-    {
-      "id": 6,
-      "title": "Doanh nghiệp bất động sản ảnh hưởng ra sao bởi dịch Covid 19?",
-      "category": "Kinh tế",
-      "image": "assets/images/articles_im3.png",
-      "excerpt": "Đêm ngày 6/3, Ban chỉ đạo phòng chống dịch Covid-19 Hà Nội triệu tập cuộc họp khẩn cấp trong đêm để thông tin về sự việc liên quan đến dịch Covid-19. Cuộc họp đã công bố xác nhận thêm6."
-    },
-    {
-      "id": 5,
-      "title": "Doanh nghiệp bất động sản ảnh hưởng ra sao bởi dịch Covid 19?",
-      "category": "Xã hội",
-      "image": "assets/images/articles_im3.png",
-      "excerpt": "Đêm ngày 6/3, Ban chỉ đạo phòng chống dịch Covid-19 Hà Nội triệu tập cuộc họp khẩn cấp trong đêm để thông tin về sự việc liên quan đến dịch Covid-19. Cuộc họp đã công bố xác nhận thêm5."
-    },
-    {
-      "id": 6,
-      "title": "Doanh nghiệp bất động sản ảnh hưởng ra sao bởi dịch Covid 19?",
-      "category": "Kinh tế",
-      "image": "assets/images/articles_im3.png",
-      "excerpt": "Đêm ngày 6/3, Ban chỉ đạo phòng chống dịch Covid-19 Hà Nội triệu tập cuộc họp khẩn cấp trong đêm để thông tin về sự việc liên quan đến dịch Covid-19. Cuộc họp đã công bố xác nhận thêm6."
-    },
-    {
-      "id": 5,
-      "title": "Doanh nghiệp bất động sản ảnh hưởng ra sao bởi dịch Covid 19?",
-      "category": "Xã hội",
-      "image": "assets/images/articles_im3.png",
-      "excerpt": "Đêm ngày 6/3, Ban chỉ đạo phòng chống dịch Covid-19 Hà Nội triệu tập cuộc họp khẩn cấp trong đêm để thông tin về sự việc liên quan đến dịch Covid-19. Cuộc họp đã công bố xác nhận thêm5."
-    },
-    {
-      "id": 6,
-      "title": "Doanh nghiệp bất động sản ảnh hưởng ra sao bởi dịch Covid 19?",
-      "category": "Kinh tế",
-      "image": "assets/images/articles_im3.png",
-      "excerpt": "Đêm ngày 6/3, Ban chỉ đạo phòng chống dịch Covid-19 Hà Nội triệu tập cuộc họp khẩn cấp trong đêm để thông tin về sự việc liên quan đến dịch Covid-19. Cuộc họp đã công bố xác nhận thêm6."
     },
     {
       "id": 7,
-      "title": "Doanh nghiệp bất động sản ảnh hưởng ra sao bởi dịch Covid 19?",
-      "category": "Giáo dục",
-      "image": "assets/images/articles_im3.png",
-      "excerpt": "Đêm ngày 6/3, Ban chỉ đạo phòng chống dịch Covid-19 Hà Nội triệu tập cuộc họp khẩn cấp trong đêm để thông tin về sự việc liên quan đến dịch Covid-19. Cuộc họp đã công bố xác nhận thêm7."
+      "title": "“Lấy cung làm chủ đạo và đẩy mạnh cầu của nền kinh tế”: Hiểu sao cho đúng?",
+      "category": "xã hội",
+      "image": "assets/images/articles_im1.png",
+      "excerpt": "Đêm ngày 6/3, Ban chỉ đạo phòng chống dịch Covid-19 Hà Nội triệu tập cuộc họp khẩn cấp trong đêm để thông tin về sự việc liên quan đến dịch Covid-19. Cuộc họp đã công bố xác nhận thêm"
     },
     {
       "id": 8,
-      "title": "Doanh nghiệp bất động sản ảnh hưởng ra sao bởi dịch Covid 19?",
-      "category": "Pháp luật",
-      "image": "assets/images/articles_im3.png",
-      "excerpt": "Đêm ngày 6/3, Ban chỉ đạo phòng chống dịch Covid-19 Hà Nội triệu tập cuộc họp khẩn cấp trong đêm để thông tin về sự việc liên quan đến dịch Covid-19. Cuộc họp đã công bố xác nhận thêm8."
+      "title": "Giá vàng hôm nay 4/8: Tiếp tục tăng mạnh trước diễn biến mới từ thị trường quốc tế",
+      "category": "kinh tế",
+      "image": "assets/images/articles_im2.png",
+      "excerpt": "Do chịu ảnh hưởng mạnh mẽ từ đà đi lên của thị trường tài chính thế giới, giá vàng trong nước hôm nay tiếp tục duy trì mức tăng trưởng ấn tượng."
     },
     {
       "id": 9,
-      "title": "Doanh nghiệp bất động sản ảnh hưởng ra sao bởi dịch Covid 19?",
-      "category": "Doanh nghiệp",
+      "title": "Xuất khẩu thủy sản đón nhận nhiều tín hiệu tích cực từ thị trường Mỹ và EU",
+      "category": "doanh nghiệp",
       "image": "assets/images/articles_im3.png",
-      "excerpt": "Đêm ngày 6/3, Ban chỉ đạo phòng chống dịch Covid-19 Hà Nội triệu tập cuộc họp khẩn cấp trong đêm để thông tin về sự việc liên quan đến dịch Covid-19. Cuộc họp đã công bố xác nhận thêm9."
+      "excerpt": "Tổng kim ngạch xuất khẩu tôm và cá tra sang các quốc gia phương Tây có sự khởi sắc lớn trong quý vừa qua nhờ nhu cầu tiêu dùng tăng trở lại."
     },
     {
       "id": 10,
-      "title": "Doanh nghiệp bất động sản ảnh hưởng ra sao bởi dịch Covid 19?",
-      "category": "Xã hội",
-      "image": "assets/images/articles_im3.png",
-      "excerpt": "Đêm ngày 6/3, Ban chỉ đạo phòng chống dịch Covid-19 Hà Nội triệu tập cuộc họp khẩn cấp trong đêm để thông tin về sự việc liên quan đến dịch Covid-19. Cuộc họp đã công bố xác nhận thêm10."
+      "title": "Nghị định mới về đăng ký doanh nghiệp qua mạng chính thức có hiệu lực từ tháng sau",
+      "category": "pháp luật",
+      "image": "assets/images/articles_im1.png",
+      "excerpt": "Nghị định mới quy định rõ ràng về các thủ tục pháp lý, tạo điều kiện thuận lợi tối đa cho doanh nghiệp thực hiện trực tuyến 100%."
     },
     {
       "id": 11,
-      "title": "Doanh nghiệp bất động sản ảnh hưởng ra sao bởi dịch Covid 19?",
-      "category": "Kinh tế",
-      "image": "assets/images/articles_im3.png",
-      "excerpt": "Đêm ngày 6/3, Ban chỉ đạo phòng chống dịch Covid-19 Hà Nội triệu tập cuộc họp khẩn cấp trong đêm để thông tin về sự việc liên quan đến dịch Covid-19. Cuộc họp đã công bố xác nhận thêm11."
+      "title": "Chuyển đổi số trong ngành y tế: Người dân được hưởng lợi gì?",
+      "category": "xã hội",
+      "image": "assets/images/articles_im2.png",
+      "excerpt": "Việc số hóa hồ sơ bệnh án và triển khai khám bệnh từ xa giúp người bệnh ở vùng sâu, vùng xa có cơ hội tiếp cận dịch vụ y tế chất lượng cao."
     },
     {
       "id": 12,
-      "title": "Doanh nghiệp bất động sản ảnh hưởng ra sao bởi dịch Covid 19?",
-      "category": "Thế giới",
+      "title": "Nhiều chính sách thuế mới hỗ trợ doanh nghiệp phục hồi sau đại dịch",
+      "category": "pháp luật",
       "image": "assets/images/articles_im3.png",
-      "excerpt": "Đêm ngày 6/3, Ban chỉ đạo phòng chống dịch Covid-19 Hà Nội triệu tập cuộc họp khẩn cấp trong đêm để thông tin về sự việc liên quan đến dịch Covid-19. Cuộc họp đã công bố xác nhận thêm12."
+      "excerpt": "Gói giãn, hoãn nộp thuế và giảm thuế suất giá trị gia tăng được kỳ vọng sẽ giúp các doanh nghiệp bảo toàn dòng tiền sản xuất."
+    },
+    {
+      "id": 13,
+      "title": "Phát triển năng lượng xanh: Xu hướng tất yếu của các nước Đông Nam Á",
+      "category": "quốc tế",
+      "image": "assets/images/articles_im1.png",
+      "excerpt": "Các quốc gia khu vực ASEAN đang đẩy mạnh đầu tư vào điện gió và điện mặt trời nhằm giảm thiểu lượng khí thải carbon ra môi trường."
+    },
+    {
+      "id": 14,
+      "title": "Thị trường bán lẻ Việt Nam: Sức hút lớn từ dòng vốn FDI đầu tư dài hạn",
+      "category": "tiếp thị",
+      "image": "assets/images/articles_im2.png",
+      "excerpt": "Sức mua lớn và tỷ lệ dân số trẻ là những yếu tố then chốt thu hút các ông lớn ngành bán lẻ quốc tế gia nhập thị trường Việt Nam."
+    },
+    {
+      "id": 15,
+      "title": "Hà Nội triển khai thêm nhiều tuyến xe buýt điện thân thiện với môi trường",
+      "category": "xã hội",
+      "image": "assets/images/articles_im3.png",
+      "excerpt": "Hệ thống xe buýt điện mới hoạt động êm ái, không khói bụi được người dân thủ đô đón nhận và đánh giá rất cao."
+    },
+    {
+      "id": 16,
+      "title": "Các doanh nghiệp công nghệ Việt vươn tầm thế giới nhờ giải pháp AI",
+      "category": "doanh nghiệp",
+      "image": "assets/images/articles_im1.png",
+      "excerpt": "Sự đầu tư bài bản vào nghiên cứu trí tuệ nhân tạo đang giúp các sản phẩm phần mềm của Việt Nam cạnh tranh sòng phẳng ở quốc tế."
+    },
+    {
+      "id": 17,
+      "title": "Luật Đất đai sửa đổi: Những điểm mới người dân cần đặc biệt lưu ý",
+      "category": "pháp luật",
+      "image": "assets/images/articles_im2.png",
+      "excerpt": "Các quy định mới về bảng giá đất sát thực tế và quy trình thu hồi đất, đền bù giải phóng mặt bằng có nhiều điểm tiến bộ vượt trội."
+    },
+    {
+      "id": 18,
+      "title": "Du lịch Việt Nam đẩy mạnh quảng bá hình ảnh ra thị trường quốc tế",
+      "category": "quốc tế",
+      "image": "assets/images/articles_im3.png",
+      "excerpt": "Các chương trình xúc tiến du lịch tại các thị trường trọng điểm châu Âu, châu Mỹ và Đông Bắc Á được tăng cường triển khai đồng bộ."
+    },
+    {
+      "id": 19,
+      "title": "Thúc đẩy liên kết vùng trong phát triển nông nghiệp công nghệ cao",
+      "category": "kinh tế",
+      "image": "assets/images/articles_im1.png",
+      "excerpt": "Việc liên kết chuỗi giá trị từ sản xuất đến tiêu thụ giúp nâng cao năng suất và bảo đảm đầu ra ổn định cho bà con nông dân."
+    },
+    {
+      "id": 20,
+      "title": "Thương mại điện tử bùng nổ: Cơ hội và thách thức cho các nhà bán lẻ truyền thống",
+      "category": "tiếp thị",
+      "image": "assets/images/articles_im2.png",
+      "excerpt": "Sự dịch chuyển mạnh mẽ sang xu hướng mua sắm trực tuyến đòi hỏi các cửa hàng truyền thống phải đổi mới phương thức tiếp cận."
+    },
+    {
+      "id": 21,
+      "title": "Hải Phòng tập trung nguồn lực xây dựng trung tâm logistics hiện đại",
+      "category": "kinh tế",
+      "image": "assets/images/articles_im3.png",
+      "excerpt": "Dự án phát triển dịch vụ hậu cần cảng biển được kỳ vọng đưa Hải Phòng thành đầu mối vận tải lớn hàng đầu khu vực."
+    },
+    {
+      "id": 22,
+      "title": "Chính phủ ban hành gói hỗ trợ lãi suất cho doanh nghiệp vừa và nhỏ",
+      "category": "pháp luật",
+      "image": "assets/images/articles_im1.png",
+      "excerpt": "Quyết định giảm lãi suất vay ưu đãi giúp củng cố nguồn vốn lưu động cho các doanh nghiệp quy mô vừa và nhỏ phục hồi sản xuất."
+    },
+    {
+      "id": 23,
+      "title": "Nâng cao chất lượng nguồn nhân lực đáp ứng yêu cầu của cách mạng 4.0",
+      "category": "xã hội",
+      "image": "assets/images/articles_im2.png",
+      "excerpt": "Các trường đại học và cơ sở đào tạo nghề liên tục đổi mới giáo trình giảng dạy thực tiễn bám sát nhu cầu chuyển đổi số toàn diện."
+    },
+    {
+      "id": 24,
+      "title": "Hợp tác kinh tế Việt Nam - Nhật Bản bước vào giai đoạn phát triển mới đầy triển vọng",
+      "category": "quốc tế",
+      "image": "assets/images/articles_im3.png",
+      "excerpt": "Mối quan hệ đối tác chiến lược sâu rộng giữa hai quốc gia tiếp tục gặt hái được nhiều thành tựu lớn trong thu hút đầu tư."
+    },
+    {
+      "id": 25,
+      "title": "Doanh nghiệp Việt Nam nỗ lực xây dựng thương hiệu quốc gia trên thị trường toàn cầu",
+      "category": "doanh nghiệp",
+      "image": "assets/images/articles_im1.png",
+      "excerpt": "Đầu tư vào chất lượng sản phẩm và bảo hộ sở hữu trí tuệ là cốt lõi để nâng cao giá trị cạnh tranh trên trường quốc tế."
+    },
+    {
+      "id": 26,
+      "title": "Bảo vệ quyền lợi người tiêu dùng trên môi trường không gian mạng",
+      "category": "tiếp thị",
+      "image": "assets/images/articles_im2.png",
+      "excerpt": "Cơ quan quản lý siết chặt kiểm tra các sàn giao dịch trực tuyến nhằm đẩy lùi hàng kém chất lượng và bảo đảm minh bạch thông tin."
+    },
+    {
+      "id": 27,
+      "title": "Đà Nẵng đẩy nhanh tiến độ thi công các dự án giao thông trọng điểm",
+      "category": "xã hội",
+      "image": "assets/images/articles_im3.png",
+      "excerpt": "Nỗ lực đẩy nhanh giải phóng mặt bằng giúp các công trình hạ tầng kỹ thuật đô thị trọng điểm được thi công đúng tiến độ."
+    },
+    {
+      "id": 28,
+      "title": "Ngân hàng nhà nước tiếp tục điều hành chính sách tiền tệ linh hoạt và ổn định",
+      "category": "kinh tế",
+      "image": "assets/images/articles_im1.png",
+      "excerpt": "Việc giữ vững mặt bằng lãi suất hợp lý giúp kiểm soát lạm phát và kích thích sản xuất kinh doanh trong nước phát triển ổn định."
+    },
+    {
+      "id": 29,
+      "title": "Xử lý nghiêm các hành vi vi phạm quy định về bảo vệ môi trường trong sản xuất",
+      "category": "pháp luật",
+      "image": "assets/images/articles_im2.png",
+      "excerpt": "Nhiều doanh nghiệp xả thải chưa qua xử lý ra sông ngòi tự nhiên đã bị lực lượng chức năng lập biên bản xử phạt nghiêm minh."
+    },
+    {
+      "id": 30,
+      "title": "Nhiều tập đoàn đa quốc gia dịch chuyển chuỗi cung ứng đầu tư sang Việt Nam",
+      "category": "doanh nghiệp",
+      "image": "assets/images/articles_im3.png",
+      "excerpt": "Môi trường chính trị ổn định và lực lượng lao động trẻ dồi dào tiếp tục định vị Việt Nam là mắt xích quan trọng của chuỗi cung ứng toàn cầu."
     }
   ],
   "sidebar": {
