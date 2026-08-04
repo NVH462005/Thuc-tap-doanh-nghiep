@@ -3,9 +3,7 @@
 // =========================
 
 function renderHashtags(hashtags) {
-
     const container = document.querySelector(".hashtag-icons");
-
     let html = `
         <img src="assets/icons/hashtag_icon.svg"
              alt="Hashtag Icon"
@@ -28,138 +26,100 @@ function renderHashtags(hashtags) {
 // =========================
 
 function renderHeaderMenu(menu) {
-
     const container = document.querySelector("header .hot-topic");
 
     container.innerHTML = menu.map((item, index) => `
-
         <div class="hot-topic-item ${index === 0 ? "active" : ""}">
-
             ${item.icon ? `
                 <div class="topic-icon">
                     <img src="${item.icon}" alt="">
                 </div>
             ` : ""}
-
             <span class="topic-text">
                 ${item.text}
             </span>
-
         </div>
-
     `).join("");
 
     container.querySelectorAll(".hot-topic-item").forEach(el => {
-
         el.addEventListener("click", () => {
-
             container.querySelectorAll(".hot-topic-item")
                 .forEach(i => i.classList.remove("active"));
-
             el.classList.add("active");
-
         });
-
     });
 }
-function renderMegaMenu(menuData, bottomData){
 
-    const container =
-        document.getElementById("mega-menu");
+function renderMegaMenu(menuData, bottomData){
+    const container = document.getElementById("mega-menu");
 
     container.innerHTML = `
-
         <div class="mega-menu-content">
-
             ${menuData.map(column => `
-
                 <div class="menu-column">
-
                     <h3>${column.title}</h3>
-
                     <ul>
                         ${column.items.map(item => `
                             <li>${item}</li>
                         `).join("")}
                     </ul>
-
                 </div>
-
             `).join("")}
-
         </div>
-
         <div class="mega-menu-bottom">
-
             ${bottomData.map(item => `
-
                 <div class="mega-bottom-item">
-
-                    <img
-                        src="${item.icon}"
-                        alt="${item.title}">
-
+                    <img src="${item.icon}" alt="${item.title}">
                     <span>${item.title}</span>
-
                 </div>
-
             `).join("")}
-
         </div>
-
     `;
 }
+
 // =========================
 // LEFT NEWS
 // =========================
 
 function renderLeftNews(newsList) {
-
     const container = document.getElementById("left-news");
 
     container.innerHTML = newsList.map(news => `
-        <div class="left-news-item">
-
-            <span class="news-topic">
+        <article class="left-news-item">
+            <a href="#" class="news-topic">
                 ${news.category}
-            </span>
-
+            </a>
             <h2 class="left-news-title">
-                ${news.title}
+                <a href="#">${news.title}</a>
             </h2>
-
-        </div>
+        </article>
     `).join("");
 }
 
 // =========================
-// FEATURED NEWS
+// FEATURED NEWS (CENTER HERO)
 // =========================
 
 function renderFeaturedNews(news) {
-
     const container = document.getElementById("featured-news");
 
     container.innerHTML = `
-        <div class="featured-news-item">
-
-            <img src="${news.image}"
-                 alt="${news.title}"
-                 class="featured-news-image">
-
+        <article class="featured-news-item">
+            <a href="#" class="featured-news-img-link">
+                <img src="${news.image}"
+                     alt="${news.title}"
+                     class="featured-news-image">
+            </a>
             <h2 class="featured-news-title">
-                ${news.title}
+                <a href="#">${news.title}</a>
             </h2>
-
-            <span class="news-topic featured-news-category">
+            <a href="#" class="news-topic featured-news-category">
                 ${news.category}
-            </span>
-
+            </a>
             <p class="featured-news-desc">
                 ${news.description}
             </p>
-
-        </div>
+        </article>
     `;
 }
 
@@ -168,93 +128,109 @@ function renderFeaturedNews(news) {
 // =========================
 
 function renderRightNews(newsList) {
-
     const container = document.getElementById("right-news");
 
     container.innerHTML = newsList.map(news => `
-        <div class="right-news-item">
-
+        <article class="right-news-item">
             <div class="right-news-title">
-                <h2>${news.title}</h2>
+                <h2><a href="#">${news.title}</a></h2>
             </div>
-
             <div class="right-news-content">
-
                 <div class="right-news-img">
-                    <img src="${news.image}"
-                         alt="${news.title}"
-                         class="right-news-image">
+                    <a href="#">
+                        <img src="${news.image}"
+                             alt="${news.title}"
+                             class="right-news-image">
+                    </a>
                 </div>
-
                 <div class="right-news-text">
-
-                    <span class="news-topic">
+                    <a href="#" class="news-topic">
                         ${news.category}
-                    </span>
-
+                    </a>
                     <div class="right-news-desc">
                         <p>${news.description}</p>
                     </div>
-
                 </div>
-
             </div>
-
-        </div>
+        </article>
     `).join("");
 }
 
 // =========================
-// ARTICLES
+// ARTICLES (NEWS FEED LIST)
 // =========================
 
 let allArticles = [];
 let currentPage = 1;
-const articlesPerPage = 5;
+const articlesPerPage = 10; // Load 10 articles per page as requested
 
 function renderArticles() {
-
     const container = document.getElementById("article-list");
-
-    const visibleArticles =
-        allArticles.slice(0, currentPage * articlesPerPage);
+    const visibleArticles = allArticles.slice(0, currentPage * articlesPerPage);
 
     container.innerHTML = visibleArticles.map(article => `
-        <div class="article-card">
-
+        <article class="article-card">
             <div class="article-image">
-                <img src="${article.image}"
-                     alt="${article.title}">
+                <a href="#">
+                    <img src="${article.image}"
+                         alt="${article.title}">
+                </a>
             </div>
-
             <div class="article-content">
-
-                <span class="news-topic">
+                <a href="#" class="news-topic">
                     ${article.category}
-                </span>
-
+                </a>
                 <h3 class="article-title">
-                    ${article.title}
+                    <a href="#">${article.title}</a>
                 </h3>
-
                 <p class="article-excerpt">
                     ${article.excerpt}
                 </p>
-
             </div>
-
-        </div>
+        </article>
     `).join("");
 
-    const loadMoreBtn =
-        document.getElementById("load-more");
+    const loadMoreBtn = document.getElementById("load-more");
 
-    if (
-        currentPage * articlesPerPage >=
-        allArticles.length
-    ) {
+    // Hide load more button if maximum limit (e.g., 50 articles) is reached or we run out
+    if (allArticles.length >= 50 && currentPage * articlesPerPage >= allArticles.length) {
         loadMoreBtn.style.display = "none";
+    } else {
+        loadMoreBtn.style.display = "flex";
     }
+}
+
+// Helper to generate unique random news articles to avoid duplicates
+function generateRandomArticles(count, startId) {
+    const categories = ["kinh tế", "xã hội", "pháp luật", "doanh nghiệp", "tiếp thị", "quốc tế"];
+    const images = [
+        "assets/images/articles_im1.png",
+        "assets/images/articles_im2.png",
+        "assets/images/articles_im3.png",
+        "assets/images/featured_im1.png",
+        "assets/images/right_im1.png",
+        "assets/images/right_im2.png"
+    ];
+    
+    const subjects = ["Thị trường", "Doanh nghiệp", "Hoạt động phát triển", "Hợp tác quốc tế", "Dự án mới", "Giải pháp công nghệ", "Chính sách mới"];
+    const topics = ["bất động sản", "tài chính ngân sách", "đầu tư thương mại", "phòng chống dịch bệnh", "chuyển đổi số", "phát triển hạ tầng", "xuất khẩu hàng hóa"];
+    const actions = ["gặp nhiều thuận lợi", "đón đầu cơ hội phục hồi", "được đẩy mạnh triển khai", "mang lại kết quả vượt mong đợi", "giúp tháo gỡ khó khăn", "hướng tới phát triển bền vững"];
+    
+    const generated = [];
+    for (let i = 0; i < count; i++) {
+        const id = startId + i;
+        const category = categories[Math.floor(Math.random() * categories.length)];
+        const image = images[Math.floor(Math.random() * images.length)];
+        
+        // Generate a random realistic title
+        const title = `${subjects[Math.floor(Math.random() * subjects.length)]} ${topics[Math.floor(Math.random() * topics.length)]} ${actions[Math.floor(Math.random() * actions.length)]} trong giai đoạn mới.`;
+        
+        // Excerpt
+        const excerpt = `Ban chỉ đạo cùng các chuyên gia kinh tế liên tục đánh giá khách quan tình hình thực tế nhằm đưa ra các đề xuất điều chỉnh chính sách hữu ích giúp phục hồi sản xuất kinh doanh hậu đại dịch.`;
+        
+        generated.push({ id, title, category, image, excerpt });
+    }
+    return generated;
 }
 
 // =========================
@@ -262,20 +238,13 @@ function renderArticles() {
 // =========================
 
 function renderSidebar(banners) {
-
-    const container =
-        document.getElementById("sidebar");
+    const container = document.getElementById("sidebar");
 
     container.innerHTML = banners.map(banner => `
         <a href="${banner.link}">
-            <img
-                src="${banner.image}"
+            <img src="${banner.image}"
                 alt="Banner"
-                style="
-                    width:100%;
-                    margin-bottom:20px;
-                    display:block;
-                "
+                style="width:100%; margin-bottom:20px; display:block;"
             >
         </a>
     `).join("");
@@ -286,7 +255,6 @@ function renderSidebar(banners) {
 // =========================
 
 function renderFooter(footer = {}) {
-
     const {
         name = "",
         address = "",
@@ -296,9 +264,6 @@ function renderFooter(footer = {}) {
         deputy = "",
         license = ""
     } = footer;
-
-    // Footer nav bar — renderTopMenu() đã render topMenu vào tất cả
-    // .hot-topic kể cả #footer-menu nên không cần xử lý thêm ở đây
 
     // Cột giữa: tên báo + địa chỉ + hotline + email
     const footerContacts = document.getElementById("footer-contacts");
@@ -321,8 +286,8 @@ function renderFooter(footer = {}) {
         `;
     }
 }
-function renderFooterMenu(menu) {
 
+function renderFooterMenu(menu) {
     const container = document.querySelector("#footer-menu");
 
     container.innerHTML = menu.map(item => `
@@ -337,7 +302,6 @@ function renderFooterMenu(menu) {
 // =========================
 
 function renderMobileFeaturedCards(featured, rightNews) {
-
     const container = document.getElementById("mobile-featured-cards");
     if (!container) return;
 
@@ -345,20 +309,18 @@ function renderMobileFeaturedCards(featured, rightNews) {
     const cards = [featured, ...rightNews];
 
     container.innerHTML = cards.map(news => `
-        <div class="mobile-featured-card">
-
+        <article class="mobile-featured-card">
             <h2 class="mfc-title">
-                ${news.title}
+                <a href="#">${news.title}</a>
             </h2>
-
             <p class="mfc-desc">
                 ${news.description || ""}
             </p>
-
-            <img src="${news.image}" alt="${news.title}">
-
+            <a href="#">
+                <img src="${news.image}" alt="${news.title}">
+            </a>
             <div class="mfc-meta">
-                <span class="news-topic">${news.category}</span>
+                <a href="#" class="news-topic">${news.category}</a>
                 <span class="mfc-share">
                     <img src="assets/icons/facebook_icon.svg"
                          alt="Chia sẻ"
@@ -366,8 +328,7 @@ function renderMobileFeaturedCards(featured, rightNews) {
                     Chia sẻ
                 </span>
             </div>
-
-        </div>
+        </article>
     `).join("");
 }
 
@@ -376,59 +337,45 @@ function renderMobileFeaturedCards(featured, rightNews) {
 // =========================
 
 function setupLoadMore() {
-
-    const button =
-        document.getElementById("load-more");
+    const button = document.getElementById("load-more");
 
     button.addEventListener("click", () => {
-
-        // Hiển thị spinner
+        // Show spinner effect
         button.disabled = true;
         button.innerHTML = '<span class="spinner"></span>';
 
         setTimeout(() => {
-
+            // Check if we need to generate random unique articles to prevent duplicates
+            if (allArticles.length < 50) {
+                const nextRandomArticles = generateRandomArticles(articlesPerPage, allArticles.length + 1);
+                allArticles = allArticles.concat(nextRandomArticles);
+            }
+            
             currentPage++;
             renderArticles();
 
-            // Khôi phục nút
+            // Restore button text
             button.disabled = false;
             button.innerHTML = 'Xem thêm <img src="assets/icons/arrow_down_icon.svg" alt="Arrow Down Icon">';
-
         }, 600);
     });
 }
 
 function setupMegaMenu(){
-
-    const menuBtn =
-        document.getElementById("menu-toggle");
-
-    const megaMenu =
-        document.getElementById("mega-menu");
-
-    const menuIcon =
-        document.getElementById("menu-icon-img");
+    const menuBtn = document.getElementById("menu-toggle");
+    const megaMenu = document.getElementById("mega-menu");
+    const menuIcon = document.getElementById("menu-icon-img");
 
     menuBtn.addEventListener("click", () => {
-
         megaMenu.classList.toggle("show");
-
         if(megaMenu.classList.contains("show")){
-
-            menuIcon.src =
-                "assets/icons/close_icon.svg";
-
+            menuIcon.src = "assets/icons/close_icon.svg";
         }else{
-
-            menuIcon.src =
-                "assets/icons/menu_icon.svg";
-
+            menuIcon.src = "assets/icons/menu_icon.svg";
         }
-
     });
-
 }
+
 // =========================
 // MOBILE BOTTOM NAV
 // =========================
@@ -450,49 +397,26 @@ function setupMobileNav() {
 fetch("./db.json")
     .then(response => response.json())
     .then(data => {
-
         renderHashtags(data.hashtags);
-
         renderHeaderMenu(data.topMenu);
-
-        renderMegaMenu(
-            data.megaMenu,
-            data.megaMenuBottom
-        );
-
+        renderMegaMenu(data.megaMenu, data.megaMenuBottom);
         renderLeftNews(data.leftNews);
-
         renderFeaturedNews(data.featuredNews);
-
         renderRightNews(data.rightNews);
+        renderMobileFeaturedCards(data.featuredNews, data.rightNews);
 
-        renderMobileFeaturedCards(
-            data.featuredNews,
-            data.rightNews
-        );
-
+        // Load the initial articles list
         allArticles = data.articles;
-
         renderArticles();
 
         renderSidebar(data.sidebar.banners);
-
         renderFooter(data.footer);
-
         renderFooterMenu(data.bottomMenu);
 
         setupMobileNav();
-
         setupMegaMenu();
-
         setupLoadMore();
-
     })
     .catch(error => {
-
-        console.error(
-            "Lỗi khi tải db.json:",
-            error
-        );
-
+        console.error("Lỗi khi tải db.json:", error);
     });
