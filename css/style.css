@@ -82,24 +82,25 @@ ul{
 .facebook-icon-top {
     width: 12px;
     height: 12px;
-    filter: invert(1) brightness(2);
+    filter: brightness(0) invert(1) !important;
     display: block;
 }
 
 .hashtag{
-    background-color: #f1f1f1;
-    font-size: 11px;
+    background: #E6E6E6;
+    font-family: 'Roboto', sans-serif;
+    font-size: 14px;
     font-weight: 500;
-    color: #555555;
-    padding: 6px 12px;
-    border-radius: 20px;
-    border: 1px solid #e2e2e2;
+    line-height: 19px;
+    color: #454545;
+    padding: 6px 16px;
+    border-radius: 16px;
     transition: all 0.2s;
-    line-height: 1;
+    display: inline-block;
 }
 
 .hashtag:hover {
-    background-color: #e0e0e0;
+    background-color: #d8d8d8;
     color: #095AAA;
 }
 .hot-topics{
@@ -122,8 +123,14 @@ ul{
     cursor: pointer;
 }
 
+.search-icon img, 
+.menu-icon img, 
+.topic-icon img, 
+.home-icon img {
+    filter: brightness(0) invert(1) !important;
+}
+
 .search-icon img, .menu-icon img {
-    filter: invert(1) brightness(2);
     width: 16px;
     height: 16px;
     display: block;
@@ -147,18 +154,22 @@ ul{
 .hot-topic-item{
     display: flex;
     align-items: center;
-    padding: 12px 10px;
+    padding: 10px 14px;
     cursor: pointer;
-    color: white;
+    color: #E6E6E6;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 500;
     font-size: 14px;
+    line-height: 19px;
     text-transform: uppercase;
     white-space: nowrap;
     gap: 4px;
-    line-height: 1;
+    height: 39px;
 }
 /* ACTIVE */
 .hot-topic-item.active{
-    background-color: #0B4888
+    background-color: #0B4888;
+    color: #FFFFFF;
 }
 
 
